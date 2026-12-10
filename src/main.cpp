@@ -7,7 +7,7 @@
 
 WebServer server(80);
 
-const char* OTA_PASSWORD = "YOUR_OTA_PASSWORD";
+const char* OTA_PASSWORD = "FIRMWARE_OTA_PASSWORD";
 
 void handleRoot() {
     server.send(200, "text/plain", "FIRMWARE GUARD ONLINE");
@@ -57,7 +57,7 @@ void setup() {
 
     WiFiManager wifiManager;
 
-    if (!wifiManager.autoConnect("FIRMWARE-GUARD-SETUP", "YOUR_SETUP_PASSWORD")) {
+    if (!wifiManager.autoConnect("FIRMWARE-GUARD-SETUP", "WIFI_SETUP_PASSWORD")) {
         Serial.println("Wi-Fi connection failed. Restarting...");
         delay(3000);
         ESP.restart();
