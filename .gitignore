@@ -1,0 +1,11 @@
+﻿.pio/
+.vscode/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.bin
+*.elf
+*.map
+firmware_backup/
+trusted_hash.txt
