@@ -10,3 +10,4 @@ venv/
 firmware_backup/
 trusted_hash.txt
 include/secrets.h
+IoT_Firmware_Integrity.zip
